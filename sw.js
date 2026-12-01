@@ -1,5 +1,5 @@
 // アプリの画面を端末に保存して、すぐ開けるようにする（記録と AI は毎回ネットから取得）
-const VERSION = "cinema-v2";
+const VERSION = "cinema-v3";
 const SHELL = [
   "./",
   "./index.html",
